@@ -1,2 +1,2 @@
 # file-newbie 
-hệ hành đi 
+hệ  điều hành đi 
