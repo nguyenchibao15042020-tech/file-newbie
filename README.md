@@ -1,1 +1,2 @@
-# file-newbie
+# file-newbie 
+hệ hành đi 
